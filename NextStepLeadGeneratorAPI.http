@@ -1,0 +1,6 @@
+@NextStepLeadGeneratorAPI_HostAddress = http://localhost:5015
+
+GET {{NextStepLeadGeneratorAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
